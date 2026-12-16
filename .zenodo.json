@@ -1,0 +1,25 @@
+{
+  "title": "PI-TF: An Uncertainty-Aware Physics-Informed Transformer Framework for PMSM Temperature Estimation",
+  "upload_type": "software",
+  "description": "Code and SRM operating-condition data for the PI-TF framework: a physics-informed Transformer with uncertainty quantification for PMSM temperature estimation, including ablation, baseline, identifiability, conformal-interval and cross-motor (PMSM-to-SRM) transfer experiments. The PMSM data come from the public LEA/Paderborn University 'Electric Motor Temperature' benchmark.",
+  "creators": [
+    {
+      "name": "Wang, Yang",
+      "affiliation": "Northwestern Polytechnical University, Xi'an, China"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "permanent magnet synchronous motor",
+    "switched reluctance motor",
+    "temperature estimation",
+    "physics-informed neural network",
+    "Transformer",
+    "uncertainty quantification",
+    "conformal prediction",
+    "transfer learning"
+  ],
+  "language": "eng",
+  "access_right": "open",
+  "version": "1.0.0"
+}

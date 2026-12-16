@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Public PMSM dataset (download separately, see README)
+code/pmsm/dataset/measures_v2.csv
+
+# Generated outputs and checkpoints (scripts recreate these)
+code/pmsm/figure_data/
+code/pmsm/results_repair/
+code/pmsm/results_ablation/
+code/pmsm/results_dpiu/
+code/pmsm/results_physics_pmsm/
+code/pmsm/results_baselines/
+code/pmsm/results_lptn_replay/
+code/pmsm/results_efficiency/
+code/pmsm/results_pi_tf_direct_init/
+code/pmsm/transfer_results/
+code/pmsm/reverse_transfer_results/
+code/srm/transfer_results/
+code/srm/results_pi_tf_direct_init/
+code/srm/results/
+*.pt
+*.pth
+*.ckpt
