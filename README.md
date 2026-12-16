@@ -1,8 +1,6 @@
 # PI-TF: An Uncertainty-Aware Physics-Informed Transformer Framework for PMSM Temperature Estimation
 
-<!-- After creating the Zenodo release, add the DOI badge here:
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
--->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25278224.svg)](https://doi.org/10.5281/zenodo.25278224)
 
 This repository contains the code and the switched reluctance motor (SRM) operating-condition
 data used in the paper. All scripts are self-contained and can be run with `python` after
@@ -182,8 +180,8 @@ reported in the paper are 2026, 2027 and 2028.
 
 ## 6. Licence and citation
 This code is distributed under the MIT License (see `LICENSE`). Citation metadata for this
-repository and the associated article is given in `CITATION.cff`. Archived releases are
-deposited on Zenodo, which assigns a DOI for the exact version used in the paper.
+repository and the associated article is given in `CITATION.cff`. The v1.0.0 release is
+archived on Zenodo at <https://doi.org/10.5281/zenodo.25278224>.
 
 ## 7. Data availability
 - PMSM data: public "Electric Motor Temperature" dataset from LEA, Paderborn University
